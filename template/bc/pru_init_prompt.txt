@@ -1,0 +1,9 @@
+Branch coverage of the method:
+```java
+{source_branch_code}
+```
+The row coverage of the method:
+```java
+{source_line_code}
+```
+Output pruned code in a Java code cell.

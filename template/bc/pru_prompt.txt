@@ -1,0 +1,6 @@
+This is the method code after pruning fully covered branches based on the previous test case coverage:
+```java
+{source_code}
+```
+Please provide more test cases to cover these branches.
+You don't need to output the previous code. Please provide new test methods with @Test, output your code in a java code cell.
