@@ -10,7 +10,7 @@ The framework is designed for complex focal methods, where directly feeding long
 ## Overview
 
 <p align="center">
-  <img src="Fig/Framework.png" alt="Overall framework of AttnProbe" width="900"/>
+  <img src="Framework.png" alt="Overall framework of AttnProbe" width="900"/>
 </p>
 
 The overall workflow consists of four stages:
